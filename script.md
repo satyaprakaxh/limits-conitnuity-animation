@@ -1,6 +1,6 @@
 # Limits and Continuity: Narration Script
 
-**Name:** Satyaprakash · **URN:** E25B070545 · **Batch:** Hopper · **Lab:** Debugger
+**Name:** Satya Prakash · **URN:** E25B070545 · **Batch:** Hopper · **Lab:** Debugger
 
 **Learning objective:** By the end of this video, the viewer will be able to explain the difference between the limit of f(x) as x → a and the value f(a), and use the three-condition test to decide whether a function is continuous at a point.
 
@@ -10,7 +10,7 @@ The video is 5:59 long and has no audio. Each paragraph below matches one on-scr
 
 *On screen:* Title card, then the 0/0 puzzle and the graph with a hole at x = 2.
 
-Hello! I am Satyaprakash, URN E25B070545, from batch Hopper, lab Debugger. In this video, we explore limits and continuity.
+Hello! I am Satya Prakash, URN E25B070545, from batch Hopper, lab Debugger. In this video, we explore limits and continuity.
 
 Let's start with a puzzle. Consider the function f of x equals x squared minus 4, divided by x minus 2.
 

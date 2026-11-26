@@ -1,6 +1,6 @@
 """
 M3 Animation Video Project — Limits and Continuity
-Student : Satyaprakash | URN : E25B070545 | Batch : Hopper | Lab : Debugger
+Student : Satya Prakash | URN : E25B070545 | Batch : Hopper | Lab : Debugger
 
 Learning objective:
   By the end of this video, the viewer will be able to explain the difference
@@ -37,7 +37,7 @@ C_DIM = GREY_B
 
 config.background_color = BG
 
-STUDENT = dict(name="Satyaprakash", urn="E25B070545", batch="Hopper", lab="Debugger")
+STUDENT = dict(name="Satya Prakash", urn="E25B070545", batch="Hopper", lab="Debugger")
 
 # Pacing: about 2.8 spoken words per second (~170 words per minute).
 WORDS_PER_SEC = 2.8
@@ -100,7 +100,7 @@ class PacedScene(Scene):
 
 # The narration (identical to script.md); used only to time each segment.
 N = {
-    "1a": "Hello! I am Satyaprakash, URN E25B070545, from batch Hopper, lab Debugger. In this video, we explore limits and continuity.",
+    "1a": "Hello! I am Satya Prakash, URN E25B070545, from batch Hopper, lab Debugger. In this video, we explore limits and continuity.",
     "1b": "Let's start with a puzzle. Consider the function f of x equals x squared minus 4, divided by x minus 2.",
     "1c": "What is f of 2? Plug it in: the top becomes 4 minus 4, which is zero, and the bottom becomes 2 minus 2, also zero. Zero over zero is undefined. So f of 2 does not exist.",
     "1d": "And yet, when we draw the graph, it looks like an ordinary straight line, with a single missing point, a hole, at x equals 2. The function clearly seems to be heading somewhere. Where? And does it matter that the point itself is missing? Answering this is exactly what limits and continuity are about.",
